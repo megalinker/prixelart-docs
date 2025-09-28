@@ -1,0 +1,79 @@
+{
+    "theme": {
+        "toggle": "Cambiar tema"
+    },
+    "search": {
+        "placeholder": "Buscar…",
+        "label": "Abrir búsqueda (Comando K / Control K)",
+        "noResults": "No se encontraron resultados para “{{query}}”",
+        "resultsFound": "{{count}} resultados"
+    },
+    "onThisPage": {
+        "title": "En esta página"
+    },
+    "codeBlock": {
+        "copy": "Copiar código",
+        "copied": "¡Copiado!",
+        "copiedSR": "Código copiado"
+    },
+    "copyButton": {
+        "copy": "Copiar",
+        "copied": "¡Copiado!",
+        "tooltip": "Copiar Contenido de la Sección"
+    },
+    "pageNav": {
+        "previous": "Anterior",
+        "next": "Siguiente"
+    },
+    "sidebar": {
+        "header": "Docs para Desarrolladores",
+        "header_business": "Docs de Negocio",
+        "introduction": "Introducción y Primeros Pasos",
+        "overview": "Resumen General",
+        "localSetup": "Configuración de Desarrollo Local",
+        "authentication": "Autenticación",
+        "architecture": "Conceptos Clave y Arquitectura",
+        "projectStructure": "Estructura del Proyecto",
+        "serviceLayer": "La Capa de Servicio",
+        "apiResponse": "Respuesta de API Estándar",
+        "permissions": "Sistema de Permisos (RBAC)",
+        "fileUploads": "Carga de Archivos (Tus.io & DO Spaces)",
+        "apiReference": "Referencia de API",
+        "apiReference_business": "Referencia de Módulos",
+        "apiAdmin": "Admin y Permisos",
+        "apiUser": "Usuario y Autenticación",
+        "apiAccounts": "Cuentas (Billeteras)",
+        "apiMovements": "Movimientos (Transacciones)",
+        "apiProducts": "Productos",
+        "apiArt": "Arte",
+        "apiOrders": "Órdenes",
+        "apiDiscounts": "Descuentos y Recargos",
+        "apiPrixers": "Prixers",
+        "apiPreferences": "Preferencias",
+        "apiOther": "Otros Módulos...",
+        "guides": "Guías Avanzadas y Flujos de Trabajo",
+        "guides_business": "Flujos de Trabajo de Negocio",
+        "guideOrderLifecycle": "El Ciclo de Vida Completo de una Orden",
+        "guidePrixerWallet": "Gestionando la Billetera de un Prixer",
+        "guideOnboarding": "Incorporando a un Nuevo Prixer",
+        "guidePricing": "El Motor de Precios y Comisiones",
+        "guideFileUploads": "El Flujo de Carga de Archivos",
+        "database": "Esquema de Base de Datos",
+        "dbUsers": "Colección `users`",
+        "dbProducts": "Colección `products`",
+        "dbOrders": "`orders` y `orderArchive`",
+        "dbArts": "Colección `arts`",
+        "dbAdmin": "`admin` y `permissions`",
+        "dbOther": "Otras Colecciones..."
+    },
+    "docMode": {
+        "dev": "Desarrollador",
+        "business": "Negocio"
+    },
+    "notFound": {
+        "title": "404 - Página No Encontrada",
+        "body": "¡Ups! La página que buscas no existe. Pudo haber sido movida o eliminada.",
+        "button": "Ir a la Página Principal"
+    },
+    "scrollToTop": "volver al inicio"
+}

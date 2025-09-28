@@ -1,0 +1,79 @@
+{
+    "theme": {
+        "toggle": "Toggle theme"
+    },
+    "search": {
+        "placeholder": "Search…",
+        "label": "Open search (Command K / Control K)",
+        "noResults": "No results found for “{{query}}”",
+        "resultsFound": "{{count}} results"
+    },
+    "onThisPage": {
+        "title": "On this page"
+    },
+    "codeBlock": {
+        "copy": "Copy code",
+        "copied": "Copied!",
+        "copiedSR": "Code copied"
+    },
+    "copyButton": {
+        "copy": "Copy",
+        "copied": "Copied!",
+        "tooltip": "Copy Section Content"
+    },
+    "pageNav": {
+        "previous": "Previous",
+        "next": "Next"
+    },
+    "sidebar": {
+        "header": "Developer Docs",
+        "header_business": "Business Docs",
+        "introduction": "Introduction & Getting Started",
+        "overview": "Overview",
+        "localSetup": "Local Development Setup",
+        "authentication": "Authentication",
+        "architecture": "Core Concepts & Architecture",
+        "projectStructure": "Project Structure",
+        "serviceLayer": "The Service Layer",
+        "apiResponse": "Standard API Response",
+        "permissions": "Permissions System (RBAC)",
+        "fileUploads": "File Uploads (Tus.io & DO Spaces)",
+        "apiReference": "API Reference",
+        "apiReference_business": "Module Reference",
+        "apiAdmin": "Admin & Permissions",
+        "apiUser": "User & Authentication",
+        "apiAccounts": "Accounts (Wallets)",
+        "apiMovements": "Movements (Transactions)",
+        "apiProducts": "Products",
+        "apiArt": "Art",
+        "apiOrders": "Orders",
+        "apiDiscounts": "Discounts & Surcharges",
+        "apiPrixers": "Prixers",
+        "apiPreferences": "Preferences",
+        "apiOther": "Other Modules...",
+        "guides": "Advanced Guides & Workflows",
+        "guides_business": "Business Workflows",
+        "guideOrderLifecycle": "The Complete Order Lifecycle",
+        "guidePrixerWallet": "Managing a Prixer's Wallet",
+        "guideOnboarding": "Onboarding a New Prixer",
+        "guidePricing": "The Pricing & Commission Engine",
+        "guideFileUploads": "The File Upload Pipeline",
+        "database": "Database Schema",
+        "dbUsers": "`users` Collection",
+        "dbProducts": "`products` Collection",
+        "dbOrders": "`orders` & `orderArchive`",
+        "dbArts": "`arts` Collection",
+        "dbAdmin": "`admin` & `permissions`",
+        "dbOther": "Other Collections..."
+    },
+    "docMode": {
+        "dev": "Developer",
+        "business": "Business"
+    },
+    "notFound": {
+        "title": "404 - Page Not Found",
+        "body": "Oops! The page you are looking for does not exist. It might have been moved or deleted.",
+        "button": "Go to Homepage"
+    },
+    "scrollToTop": "scroll back to top"
+}
